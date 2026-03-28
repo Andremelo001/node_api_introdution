@@ -1,0 +1,27 @@
+POST http://localhost:3333/create-video
+Content-Type: application/json
+
+{
+    "title": "teste video 3",
+    "description": "teste descricao",
+    "duration": 120
+}
+
+###
+
+GET http://localhost:3333/list-video
+
+###
+
+PUT http://localhost:3333/update-video/50d2ebd3-f781-449f-b3a5-e7472f8be0d1
+Content-Type: application/json
+
+{
+    "title": "teste video lerolero",
+    "description": "teste descricao",
+    "duration": 120
+}
+
+###
+
+DELETE  http://localhost:3333/delete-video/7820e6fc-d7c6-467a-a273-977181647365
